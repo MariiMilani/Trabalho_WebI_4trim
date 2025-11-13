@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle Financeiro</title>
+</head>
+<body>
+    <h1>Controle financeiro</h1>
+
+    <div class="container">
+        <button onclick="mostrarFormulario()">Novo movimento</button>
+
+        <!-- Formulário de novo movimento-->
+        <form id="form-movimento" style="display: none;" onsubmit="adicionarTransacao(event)">
+            <label>Descrição:</label>
+            <input type="text" id="descricao" placeholder="Salário" required>
+      
+            <label>Valor:</label>
+            <input type="number" id="valor" placeholder="0.00" required>
+      
+            <label>Tipo:</label>
+            <input type="text" id="tipo" placeholder="Receita" required>
+      
+            <label>Data:</label>
+            <input type="date" id="data" placeholder="2025-11-12" required>
+      
+            <button type="submit">Adicionar</button>
+          </form>
+
+
+          <!-- Tabela de movimentos -->
+        <div class="container-movimentos">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Descrição</th>
+                        <th>Valor</th>
+                        <th>Tipo</th>
+                        <th>Data</th>
+                    </tr>
+                </thead>
+                <tbody id="tabela-movimentos">
+                
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
+<script src="./script.js"></script>
